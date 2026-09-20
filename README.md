@@ -122,9 +122,7 @@ Switch ports were assigned to specific VLANs:
 
 * Fa0/1 and Fa0/2 assigned to VLAN 10
 * Fa0/3 and Fa0/4 assigned to VLAN 20
-
 ---
-
 ## Step 5: Trunk Port Configuration
 
 Configured the switch port connected to the router as trunk mode to allow VLAN traffic.
