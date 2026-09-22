@@ -20,7 +20,6 @@ The main objective of this project is to understand and implement basic networki
 * IP addressing
 * Connectivity testing
 
-This project also helps beginners understand how secure communication is managed inside a network environment.
 
 ---
 
